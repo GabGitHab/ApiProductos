@@ -1,0 +1,14 @@
+C:\Users\Gabriel\source\repos\ProductosApi\ProductosApi\bin\Debug\net8.0\ProductosApi.exe
+C:\Users\Gabriel\source\repos\ProductosApi\ProductosApi\bin\Debug\net8.0\ProductosApi.deps.json
+C:\Users\Gabriel\source\repos\ProductosApi\ProductosApi\bin\Debug\net8.0\ProductosApi.runtimeconfig.json
+C:\Users\Gabriel\source\repos\ProductosApi\ProductosApi\bin\Debug\net8.0\ProductosApi.dll
+C:\Users\Gabriel\source\repos\ProductosApi\ProductosApi\bin\Debug\net8.0\ProductosApi.pdb
+C:\Users\Gabriel\source\repos\ProductosApi\ProductosApi\obj\Debug\net8.0\ProductosApi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gabriel\source\repos\ProductosApi\ProductosApi\obj\Debug\net8.0\ProductosApi.AssemblyInfoInputs.cache
+C:\Users\Gabriel\source\repos\ProductosApi\ProductosApi\obj\Debug\net8.0\ProductosApi.AssemblyInfo.cs
+C:\Users\Gabriel\source\repos\ProductosApi\ProductosApi\obj\Debug\net8.0\ProductosApi.csproj.CoreCompileInputs.cache
+C:\Users\Gabriel\source\repos\ProductosApi\ProductosApi\obj\Debug\net8.0\ProductosApi.dll
+C:\Users\Gabriel\source\repos\ProductosApi\ProductosApi\obj\Debug\net8.0\refint\ProductosApi.dll
+C:\Users\Gabriel\source\repos\ProductosApi\ProductosApi\obj\Debug\net8.0\ProductosApi.pdb
+C:\Users\Gabriel\source\repos\ProductosApi\ProductosApi\obj\Debug\net8.0\ProductosApi.genruntimeconfig.cache
+C:\Users\Gabriel\source\repos\ProductosApi\ProductosApi\obj\Debug\net8.0\ref\ProductosApi.dll
